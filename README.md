@@ -72,6 +72,8 @@
 - [你以为懂了 Agent Loop，其实你完全不懂 Loop Engineering](https://toutiao.com/group/7653473380507451914) - Agent Loop vs Loop Engineering 区别
 - [七步装好 Loop Engineering](https://toutiao.com/group/7659040140370788927) - 7 步搭建法
 - [Harness Engineering 翻篇，Loop Engineering 已至](https://toutiao.com/group/7649357423886615081) - 四代演进
+- [Loop 的本质：控制论](https://mp.weixin.qq.com/s/7_QUAetJiDlH9pTXfsAAJA) - Datawhale 王大鹏，控制论视角看 Loop，传感器决定收敛速度 ⭐强烈推荐
+- [Anthropic 11 页 Loop Engineering 报告解读](https://mp.weixin.qq.com/s/uTVEAxmfZb7mxCQoE5jLfQ) - 5 步动作 + 6 大组件 + Stripe 1300 PR/周案例 ⭐强烈推荐
 
 ---
 
